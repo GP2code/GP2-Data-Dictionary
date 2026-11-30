@@ -22,17 +22,17 @@ The example of mapping for study_arm and diagnosis to the three GP2 phenotype va
 | RBD arm | Prodromal | Prodromal | Prodromal | Other | Prodromal |
 | RBD arm | Prodromal | PD | PD | PD | PD |
 | RBD arm | Prodromal | MSA | MSA | Other | MSA |
-| ABC Town study | Population Study | Control* | Population Control | Other | Population Control |
-| ABC Town study | Population Study | MCI | Undetermined-MCI | Other | Undetermined-MCI |
-| ABC Town study | Population Study | Dementia | Undetermined-Dementia | Other | Undetermined-Dementia |
-| ABC Town study | Population Study | AD | AD | Other | AD |
-| ABC Town study | Population Study | PD | PD | PD | PD |
+| ABC Town study | Population Cohort | Control* | Population Control | Other | Population Control |
+| ABC Town study | Population Cohort | MCI | Undetermined-MCI | Other | Undetermined-MCI |
+| ABC Town study | Population Cohort | Dementia | Undetermined-Dementia | Other | Undetermined-Dementia |
+| ABC Town study | Population Cohort | AD | AD | Other | AD |
+| ABC Town study | Population Cohort | PD | PD | PD | PD |
 | EFG Brain bank | Brain Bank | PD | PD | PD | PD |
 | EFG Brain bank | Brain Bank | AD | AD | Other | AD |
 | EFG Brain bank | Brain Bank | AD and PD | Mix | Other | Mix |
-| LRRK2 - Control | Genetic Enrichment | Control | Control | Other | Unaffected |
-| LRRK2 - Control | Genetic Enrichment | Prodromal (Anosmia) | Control | Other | Unaffected |
-| LRRK2 - PD | Genetic Enrichment | PD | PD | Other | Affected_PD |
+| LRRK2 - Control | Genetically Enriched | Control | Control | Other | Unaffected |
+| LRRK2 - Control | Genetically Enriched | Prodromal (Anosmia) | Control | Other | Unaffected |
+| LRRK2 - PD | Genetically Enriched | PD | PD | Other | Affected_PD |
 | Family Based Recruit | Monogenic | PD | PD | Other | Affected_PD |
 | Family Based Recruit | Monogenic | Control** | Control | Other | Unaffected |
 
